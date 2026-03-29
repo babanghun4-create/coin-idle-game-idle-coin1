@@ -1,0 +1,1 @@
+# coin-idle-game-idle-coin1
